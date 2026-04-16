@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__springai-kb__list_topics",
+      "mcp__springai-kb__get_document",
+      "Bash(./mvnw compile *)"
+    ]
+  }
+}

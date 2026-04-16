@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: springai
+
+  ai:
+    model:
+      chat: azure-openai
+
+    azure:
+      openai:
+        api-key: ${AZURE_OPENAI_API_KEY}
+        endpoint: ${AZURE_OPENAI_ENDPOINT}
+        chat:
+          options:
+            deployment-name: ${AZURE_OPENAI_DEPLOYMENT_NAME:gpt-4o}
+            temperature: 0.3
